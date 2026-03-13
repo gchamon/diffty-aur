@@ -1,0 +1,29 @@
+# makepkg build directories
+src/
+pkg/
+
+# downloaded source archives
+*.tar
+*.tar.*
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.zst
+
+# built package artifacts
+*.pkg.tar
+*.pkg.tar.*
+*.pkg.tar.zst
+*.pkg.tar.xz
+
+# debug packages
+*-debug-*.pkg.tar.*
+
+# logs
+*.log
+
+# temporary files
+*.tmp
+*.temp
