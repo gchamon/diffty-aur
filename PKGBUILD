@@ -19,6 +19,13 @@ build() {
 check() {
     cd "$srcdir/$pkgname-$_commit"
 
+    export HOME="$(mktemp -d)"
+    export GIT_CONFIG_GLOBAL="$HOME/.gitconfig"
+
+    git config --global user.name "makepkg"
+    git config --global user.email "makepkg@example.invalid"
+    git config --global init.defaultBranch main
+
     go test ./...
 }
 
